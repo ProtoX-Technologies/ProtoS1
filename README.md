@@ -1,105 +1,103 @@
-# ⚡ Proto S1 — Cyberdeck & Hardware Multi-Tool
+# ⚡ Proto S1 — Hardware Multi-Tool & Cyberdeck
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=0071E3&center=true&vCenter=true&width=720&lines=%E2%9A%A1+PROTO+S1+MULTI-TOOL+(v2.5);%F0%9F%94%97+Official+Portal%3A+https%3A%2F%2Fs1.protox.in%2F;%F0%9F%93%A1+WiFi+%7C+BLE+HID+%26+DuckyScript+%7C+ESP-NOW+%26+MQTT;%F0%9F%94%AC+Sensor+Lab+%26+24-Pin+Visual+GPIO+Patch-Bay;%F0%9F%8E%AE+4+Switchable+UI+Engines+%2B+Retro+Arcade" alt="Proto S1 Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=0071E3&center=true&vCenter=true&width=720&lines=%E2%9A%A1+PROTO+S1+MULTI-TOOL+(v2.5);%F0%9F%94%97+Official+Portal%3A+https%3A%2F%2Fs1.protox.in%2F;%F0%9F%94%8C+24-Pin+Hardware+Expansion+Header+%26+Pinout;%F0%9F%93%A1+WiFi+%7C+BLE+HID+%7C+ESP-NOW+%7C+MQTT+%7C+Sensor+Lab;%F0%9F%8E%AE+4+UI+Themes+%7C+11+GPIO+Lab+Tools+%7C+MicroSD+Flasher" alt="Proto S1 Banner" />
 </p>
 
 <p align="center">
-  <a href="https://s1.protox.in/"><img src="https://img.shields.io/badge/Official%20Device-s1.protox.in-0071e3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Official Website" /></a>
-  <a href="https://github.com/ProtoX-CREATION/ProtoS1"><img src="https://img.shields.io/badge/GitHub-ProtoX--CREATION%2FProtoS1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" /></a>
-  <a href="#-hardware-pinout--display-auto-detection"><img src="https://img.shields.io/badge/Platform-ESP32%20Dual--Core-red?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" /></a>
-  <a href="#8-firmware-hub--dual-ota"><img src="https://img.shields.io/badge/Firmware-v2.5--Proto%20S1-10b981?style=for-the-badge" alt="v2.5" /></a>
-  <a href="#-hardware-pinout--display-auto-detection"><img src="https://img.shields.io/badge/Display-1.3%22%20%2F%200.96%22%20Auto%20OLED-f59e0b?style=for-the-badge" alt="OLED" /></a>
+  <a href="https://s1.protox.in/"><img src="https://img.shields.io/badge/Official%20Portal-s1.protox.in-0071e3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Official Portal" /></a>
+  <a href="https://github.com/ProtoX-CREATION/ProtoS1"><img src="https://img.shields.io/badge/GitHub-ProtoX--CREATION%2FProtoS1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="#-hardware-specifications"><img src="https://img.shields.io/badge/Hardware-ESP32%20Platform-red?style=for-the-badge&logo=espressif&logoColor=white" alt="Hardware" /></a>
+  <a href="#-24-pin-expansion-header--wiring-guide"><img src="https://img.shields.io/badge/Expansion-24--Pin%20GPIO%20Bay-f59e0b?style=for-the-badge" alt="24-Pin Header" /></a>
+  <a href="#-all-built-in-features"><img src="https://img.shields.io/badge/OS-Protoware%20v2.5-10b981?style=for-the-badge" alt="Protoware v2.5" /></a>
   <a href="https://wa.me/917338006528?text=Enquiry%20for%20the%20Proto%20S1%20hardware"><img src="https://img.shields.io/badge/Support-WhatsApp%20(+91%207338006528)-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Support" /></a>
 </p>
 
 ---
 
-## 🌐 Official Links & Resources
+## 🌐 Official Links & Support
 
-| Resource | URL |
+| Resource | Details |
 | :--- | :--- |
-| **Official Device Portal** | [https://s1.protox.in/](https://s1.protox.in/) |
-| **GitHub Repository** | [https://github.com/ProtoX-CREATION/ProtoS1](https://github.com/ProtoX-CREATION/ProtoS1) |
-| **GitHub Organization** | [https://github.com/ProtoX-CREATION](https://github.com/ProtoX-CREATION) |
-| **Web Serial Flasher** | Browser-based 1-click deployment via [web/index.html](web/index.html) |
-| **Hardware & Sales Enquiry** | [WhatsApp (+91 7338006528)](https://wa.me/917338006528?text=Enquiry%20for%20the%20Proto%20S1%20hardware) |
-| **Company** | **ProtoX** |
+| **Official Device Website** | [https://s1.protox.in/](https://s1.protox.in/) |
+| **Product Repository** | [https://github.com/ProtoX-CREATION/ProtoS1](https://github.com/ProtoX-CREATION/ProtoS1) |
+| **WhatsApp Sales & Activation** | [+91 7338006528](https://wa.me/917338006528?text=Enquiry%20for%20the%20Proto%20S1%20hardware) |
+| **Brand / Company** | **ProtoX** |
 
 ---
 
-## 🌟 What is Proto S1?
+## 🌟 Product Overview
 
-**Proto S1** is an all-in-one portable hardware multi-tool, wireless utility, sensor diagnostic bench, and signal generator built on the **ESP32 dual-core** microcontroller architecture running **Protoware OS v2.5** (`v2.5-Proto S1`).
+**Proto S1** is a compact, portable **ESP32-based hardware multi-tool and cyberdeck** engineered by **ProtoX**. Built on a custom black PCB with integrated front-and-rear hardware, Proto S1 combines a crisp **128×64 OLED display**, a **5-way tactile navigation pad**, a **MicroSD card slot**, wireless connectivity (**Wi-Fi & Bluetooth Low Energy**), and an exposed **24-pin external GPIO expansion bay**.
 
-Engineered for embedded developers, hardware tinkerers, students, and field diagnostics, Proto S1 packs an **auto-detecting 128×64 I2C OLED display** (1.3" SH1106 & 0.96" SSD1306), a **5-way tactile navigation pad**, an on-screen **24-pin DIP IC visual patch-bay**, a **FAT32 MicroSD interface** (20 MHz VSPI with 4 MHz fallback), **4 switchable cyberdeck UI themes**, and a **Dual-OTA partition layout** (twin 1.98 MB app slots) with automatic rollback protection.
-
-```text
- ___________________________________________________________________
-|  [Proto S1 v2.5]                                    8 Core Suites |
-| ┌───────────────────────────────────────────────────────────────┐ |
-| │  [>] 1. WiFi        (Scanner, Captive OTA Portal, Saved Logs) │ |
-| │      2. Bluetooth   (BLE Scan, Mouse, Keyboard, HID Scripts)  │ |
-| │      3. Communicate (ESP-NOW Peer Chat, RF Chat, MQTT Chat)   │ |
-| │      4. Sensor      (MPU6050, IR, Ultrasonic, PIR, Touch, DHT)│ |
-| │      5. GPIO        (Servo, Waveforms, Motor, NeoPixel, I2C)  │ |
-| │      6. Games       (Snake, Bird, Bricks, Pong + High Scores) │ |
-| │      7. Settings    (4 UI Engines, Brightness, SysInfo, About)│ |
-| │      8. Firmware    (SD .bin Flasher, GitHub OTA, Version)    │ |
-| └───────────────────────────────────────────────────────────────┘ |
-|  [UP / DN] Navigate    [RIGHT] Select    [LEFT] Back    [CTR] Exit|
-|___________________________________________________________________|
-```
+Whether you use the built-in **Protoware v2.5** operating system out of the box or connect external sensors, servos, and modules for your own **customized hardware projects**, this guide documents every physical pin connection, specification, and feature available on the device.
 
 ---
 
-## 🎮 Tactile Navigation Pad
+## 📋 Hardware Specifications
 
-Proto S1 uses a **5-button tactile navigation pad** connected to hardware-debounced GPIOs with internal pull-ups (`HIGH_PULL`, `Active LOW`, repeat acceleration on hold):
+| Category | Specification | Details |
+| :--- | :--- | :--- |
+| **Processing Platform** | **ESP32 Architecture** | Dual-core embedded microcontroller (`ESP32-D0WD` class) |
+| **Display** | **128×64 Monochrome OLED** | I2C interface (`0x3C` primary / `0x3D` alt), supports `1.3"` (`SH1106`) & `0.96"` (`SSD1306`) |
+| **Navigation Controls** | **5-Way Tactile Button Pad** | UP, DOWN, LEFT, RIGHT, CENTER physical push buttons |
+| **Wireless Connectivity** | **2.4 GHz Wi-Fi & BLE** | Wi-Fi Station/AP, ESP-NOW, MQTT, and Bluetooth Low Energy HID |
+| **Storage** | **MicroSD Card Slot** | High-speed SPI interface (FAT32) for scripts, logs & `.bin` firmware |
+| **Hardware Expansion** | **24-Pin GPIO Header** | Dual-row external header (`3.3V`, `+5V`, `GND`, I2C, SPI, PWM, ADC) |
+| **Power & Interface** | **USB + Battery Support** | USB interface for power, serial data, and firmware updates |
+| **Physical Construction** | **Custom Black PCB** | Compact, portable integrated front-and-rear hardware design |
+| **Software** | **Protoware OS v2.5** | Menu-driven multi-tool OS with 4 UI themes & Dual-OTA recovery |
+
+---
+
+## 🎮 Tactile Navigation Controls
+
+Proto S1 is operated one-handedly via its **5-way tactile push-button pad**:
 
 ```text
                       ┌───────────────┐
                       │   ▲ UP (26)   │
-                      │   Prev / +    │
+                      │  Up / +Value  │
      ┌────────────────┼───────────────┼────────────────┐
      │   ◄ LEFT (25)  │  ● CENTER(32) │   ► RIGHT(27)  │
-     │   Back / -     │  Select/Home  │  Select / +    │
+     │  Back / -Value │ Action / Exit │ Select / +Value│
      └────────────────┼───────────────┼────────────────┘
                       │  ▼ DOWN (33)  │
-                      │   Next / -    │
+                      │ Down / -Value │
                       └───────────────┘
 ```
 
-| Button | ESP32 GPIO | Mode | Navigation Role | In-Tool / Interactive Action |
+| Button | GPIO Pin | Electrical Logic | Main Navigation | Inside Tools & Utilities |
 | :--- | :---: | :---: | :--- | :--- |
-| **UP** | `GPIO 26` | `INPUT_PULLUP` | Scroll / Move Up | Move mouse up, increase angle/brightness, move pin cursor up |
-| **DOWN** | `GPIO 33` | `INPUT_PULLUP` | Scroll / Move Down | Move mouse down, decrease brightness, move pin cursor down |
-| **LEFT** | `GPIO 25` | `INPUT_PULLUP` | Back / Cancel | Move cursor/mouse left, decrease frequency/angle/duty |
-| **RIGHT** | `GPIO 27` | `INPUT_PULLUP` | **Select / OK** | Enter submenu, move mouse right, increase frequency/angle/duty |
-| **CENTER** | `GPIO 32` | `INPUT_PULLUP` | **Action / Exit** | Confirm selection, mouse click, long-press to exit BLE HID modes |
+| **UP** | `GPIO 26` | Active `LOW` (Internal Pull-Up) | Move selection up | Move mouse up / Increase value / Adjust brightness |
+| **DOWN** | `GPIO 33` | Active `LOW` (Internal Pull-Up) | Move selection down | Move mouse down / Decrease value / Adjust brightness |
+| **LEFT** | `GPIO 25` | Active `LOW` (Internal Pull-Up) | **Back** / Previous menu | Move cursor left / Decrease frequency or angle |
+| **RIGHT** | `GPIO 27` | Active `LOW` (Internal Pull-Up) | **Select / OK** | Enter tool / Move cursor right / Increase frequency or angle |
+| **CENTER** | `GPIO 32` | Active `LOW` (Internal Pull-Up) | **Confirm / Exit** | Mouse click / Toggle state / Long-press to exit BLE Mouse/Keyboard |
 
 ---
 
-## 🔌 Hardware Pinout & Display Auto-Detection
+## 🔌 Core Onboard Hardware Connections
 
-### Fixed System Bus Allocation ([include/pindefs.h](include/pindefs.h) & [include/CONFIG.h](include/CONFIG.h))
+If you are developing **custom firmware** or integrating **external electronics** with Proto S1, use the exact hardware pin assignments below so all onboard peripherals work properly:
 
-| Subsystem | Signal | ESP32 GPIO | Technical Notes |
+### 1. Onboard Peripherals Bus Map
+
+| Hardware Peripheral | Signal | ESP32 GPIO | Notes for Custom Projects |
 | :--- | :--- | :---: | :--- |
-| **OLED Display (I2C)** | `SDA` | `GPIO 21` | I2C Data (`0x3C` primary, `0x3D` fallback) |
-| | `SCL` | `GPIO 22` | I2C Clock |
-| **MicroSD Card (VSPI)** | `SCK` | `GPIO 18` | 20 MHz SPI clock (4 MHz automatic fallback) |
-| | `MISO` | `GPIO 19` | SPI Master In / Slave Out |
-| | `MOSI` | `GPIO 23` | SPI Master Out / Slave In |
-| | `CS` | `GPIO 13` | SD Card Chip Select |
-| **5-Way Tactile Pad** | `UP` | `GPIO 26` | Active LOW, 50 ms hardware debounce |
-| | `DOWN` | `GPIO 33` | Active LOW, 50 ms hardware debounce |
-| | `LEFT` | `GPIO 25` | Active LOW (`Back`) |
-| | `RIGHT` | `GPIO 27` | Active LOW (`Select / OK`) |
-| | `CENTER` | `GPIO 32` | Active LOW (`Center / Exit`) |
+| **OLED Display (I2C)** | `SDA` | `GPIO 21` | Default I2C address `0x3C` (fallback `0x3D`) |
+| | `SCL` | `GPIO 22` | Shared I2C bus — external I2C sensors can share `21` & `22` |
+| **MicroSD Card (SPI)** | `SCK` | `GPIO 18` | Hardware VSPI Clock |
+| | `MISO` | `GPIO 19` | Hardware VSPI MISO |
+| | `MOSI` | `GPIO 23` | Hardware VSPI MOSI |
+| | `CS` | `GPIO 13` | SD Card Chip Select (`Active LOW`) |
+| **5-Way Tactile Pad** | `UP` | `GPIO 26` | Configure as `INPUT_PULLUP` (`LOW` when pressed) |
+| | `DOWN` | `GPIO 33` | Configure as `INPUT_PULLUP` (`LOW` when pressed) |
+| | `LEFT` | `GPIO 25` | Configure as `INPUT_PULLUP` (`LOW` when pressed) |
+| | `RIGHT` | `GPIO 27` | Configure as `INPUT_PULLUP` (`LOW` when pressed) |
+| | `CENTER` | `GPIO 32` | Configure as `INPUT_PULLUP` (`LOW` when pressed) |
 
-### `DualOLED` Auto-Detection Engine ([include/display.h](include/display.h))
-Built-in `DISPLAY_AUTO` probes I2C addresses `0x3C` / `0x3D` at boot and inspects the controller status readback byte to automatically configure the initialization registers for either a **1.3" SH1106** or **0.96" SSD1306** 128×64 monochrome OLED without recompiling firmware. Dedicated `-D DISPLAY_TYPE=DISPLAY_SSD1306` build target is also provided in [platformio.ini](platformio.ini).
+### 2. Full ESP32 Signal Layout
 
 ```text
                                ┌───────────────────┐
@@ -114,18 +112,18 @@ Built-in `DISPLAY_AUTO` probes I2C addresses `0x3C` / `0x3D` at boot and inspect
    (BTN LEFT)       GPIO 25 ───┤ 9              22 ├─── GPIO 5  (Available)
    (BTN UP)         GPIO 26 ───┤ 10             21 ├─── GPIO 17 (Available)
    (BTN RIGHT)      GPIO 27 ───┤ 11             20 ├─── GPIO 16 (Available)
-   (IO / Trig/Echo) GPIO 14 ───┤ 12             19 ├─── GPIO 4  (Available)
-   (PWM / Signal)   GPIO 12 ───┤ 13             18 ├─── GPIO 0  (Boot)
-   (SD Card CS)     GPIO 13 ───┤ 14             17 ├─── GPIO 2  (Default LED/IO)
+   (Available I/O)  GPIO 14 ───┤ 12             19 ├─── GPIO 4  (Available)
+   (Available I/O)  GPIO 12 ───┤ 13             18 ├─── GPIO 0  (Boot)
+   (SD Card CS)     GPIO 13 ───┤ 14             17 ├─── GPIO 2  (Default LED / Free I/O)
                         GND ───┤ 15             16 ├─── GPIO 15 (Available)
                                └───────────────────┘
 ```
 
 ---
 
-## 🔬 24-Pin Visual DIP IC Expansion Bay
+## 🔬 24-Pin Expansion Header & Wiring Guide
 
-Both the **GPIO Laboratory** ([src/gpio_module.cpp](src/gpio_module.cpp)) and **Sensor Lab** ([src/sensor_module.cpp](src/sensor_module.cpp)) render an interactive **24-pin DIP IC schematic** directly on the OLED screen so you can dynamically select and route any safe header pin to a sensor or actuator—while automatically protecting critical system lines (navigation buttons & OLED I2C).
+Proto S1 brings out a **24-pin dual-row expansion header** (12 Top pins + 12 Bottom pins) matching the interactive pin diagram shown on the device screen:
 
 ```text
 Top Row (12 Pins):
@@ -135,228 +133,140 @@ Bottom Row (12 Pins):
   [ +5  ] [ GND ] [ 32  ] [ 27  ] [ 26  ] [ 25  ] [ 39  ] [ 36  ] [ 35  ] [ 34  ] [ 3.3 ] [ GND ]
 ```
 
-| Row & Slot | Label | GPIO | Role / Protection Status |
-| :---: | :---: | :---: | :--- |
-| **Top 1 / 11** | `3.3` | — | 3.3V Regulated Power Rail |
-| **Top 2** | `SCL` | `GPIO 22` | I2C Clock (Protected System Bus) |
-| **Top 3** | `SDA` | `GPIO 21` | I2C Data (Protected System Bus) |
-| **Top 4** | `2` | `GPIO 2` | General Purpose Digital I/O & Default Pin |
-| **Top 5** | `18` | `GPIO 18` | SPI SCK / Available Digital I/O |
-| **Top 6** | `19` | `GPIO 19` | SPI MISO / Available Digital I/O |
-| **Top 7** | `23` | `GPIO 23` | SPI MOSI / Available Digital I/O |
-| **Top 8** | `14` | `GPIO 14` | Available I/O / Ultrasonic Echo Default |
-| **Top 9** | `12` | `GPIO 12` | Available I/O / PWM / Waveforms |
-| **Top 10** | `13` | `GPIO 13` | MicroSD Chip Select (`SD_CS`) |
-| **Top 12** | `GND` | — | Common Ground |
-| **Bottom 1** | `+5` | — | 5V VIN Power Rail |
-| **Bottom 2 / 12** | `GND` | — | Common Ground |
-| **Bottom 3–6** | `32, 27, 26, 25` | `32, 27, 26, 25` | Navigation Buttons (Protected System Pins) |
-| **Bottom 7–10** | `39, 36, 35, 34` | `39, 36, 35, 34` | Input-Only Pins (ADC1 Analog / Digital Sensors) |
-| **Bottom 11** | `3.3` | — | Auxiliary 3.3V Power Rail |
+### Top Row Pin Reference
+
+| Slot | Label | GPIO / Rail | Type | Best Used For |
+| :---: | :---: | :---: | :---: | :--- |
+| **1** | `3.3` | `3.3V` | Power Out | Powering 3.3V sensors and I2C modules |
+| **2** | `SCL` | `GPIO 22` | System I2C | External I2C sensors (MPU6050, BME280, DS3231, LCD) |
+| **3** | `SDA` | `GPIO 21` | System I2C | External I2C sensors (shared with onboard OLED) |
+| **4** | `2` | `GPIO 2` | **Free Digital I/O** | Primary pin for LEDs, Relays, DHT11, IR, Touch, Servos |
+| **5** | `18` | `GPIO 18` | SPI / Digital I/O | External SPI devices (`SCK`) or Digital I/O when SD is idle |
+| **6** | `19` | `GPIO 19` | SPI / Digital I/O | External SPI devices (`MISO`) or Digital I/O when SD is idle |
+| **7** | `23` | `GPIO 23` | SPI / Digital I/O | External SPI devices (`MOSI`) or Digital I/O when SD is idle |
+| **8** | `14` | `GPIO 14` | **Free Digital I/O** | PWM signals, Ultrasonic `ECHO`, Motor driver, Servos |
+| **9** | `12` | `GPIO 12` | **Free Digital I/O** | Waveforms, NeoPixel (`WS2812B`), PWM output |
+| **10** | `13` | `GPIO 13` | System SPI (`SD_CS`) | Reserved for MicroSD Chip Select |
+| **11** | `3.3` | `3.3V` | Power Out | Secondary 3.3V supply rail |
+| **12** | `GND` | `GND` | Ground | Common negative reference |
+
+### Bottom Row Pin Reference
+
+| Slot | Label | GPIO / Rail | Type | Best Used For |
+| :---: | :---: | :---: | :---: | :--- |
+| **1** | `+5` | `5V (VIN)` | Power Out | Powering 5V sensors (HC-SR04, Relays, small Servos via USB) |
+| **2** | `GND` | `GND` | Ground | Common negative reference |
+| **3** | `32` | `GPIO 32` | System Button | Navigation `CENTER` button (avoid loading externally) |
+| **4** | `27` | `GPIO 27` | System Button | Navigation `RIGHT` button (avoid loading externally) |
+| **5** | `26` | `GPIO 26` | System Button | Navigation `UP` button (avoid loading externally) |
+| **6** | `25` | `GPIO 25` | System Button | Navigation `LEFT` button (avoid loading externally) |
+| **7** | `39` | `GPIO 39` | **Input Only (ADC1)** | Analog sensors, PIR trigger, Voltage sensing *(no internal pull-up)* |
+| **8** | `36` | `GPIO 36` | **Input Only (ADC1)** | Analog sensors, PIR trigger, Digital sensor read *(no internal pull-up)* |
+| **9** | `35` | `GPIO 35` | **Input Only (ADC1)** | Analog sensors, PIR trigger, Digital sensor read *(no internal pull-up)* |
+| **10** | `34` | `GPIO 34` | **Input Only (ADC1)** | Analog sensors, PIR trigger, Digital sensor read *(no internal pull-up)* |
+| **11** | `3.3` | `3.3V` | Power Out | Auxiliary 3.3V supply rail |
+| **12** | `GND` | `GND` | Ground | Common negative reference |
+
+### ⚠️ Hardware Safety & Custom Project Wiring Tips
+1. **3.3V Logic Only**: All ESP32 GPIO pins operate at **3.3V logic**. Never feed **5V signals** directly into any GPIO pin (use a voltage divider or logic level shifter for 5V sensor outputs such as HC-SR04 `ECHO` if powered from `+5V`).
+2. **Primary User GPIOs**: Start with **`GPIO 2`**, **`GPIO 14`**, **`GPIO 12`** for output/bidirectional modules, and **`GPIO 34, 35, 36, 39`** for analog/digital inputs.
+3. **Input-Only Pins (`34–39`)**: Pins `34, 35, 36, 39` cannot output signals (`OUTPUT`) and do not have internal pull-up/pull-down resistors—use an external `10kΩ` pull-up resistor if connecting a bare switch.
+4. **Boot Strapping Note (`GPIO 12` & `GPIO 2`)**: Avoid pulling `GPIO 12` `HIGH` during power-on/reset, as it sets ESP32 flash voltage on boot.
+5. **High-Current Loads**: Do not power large DC motors or high-current relays directly from the `3.3V` pin—use an external driver/transistor stage and tie `GND` together.
 
 ---
 
-## 🛠️ Complete Feature Suite (`8` Core Subsystems)
+## 💡 Quick External Wiring Examples
 
-### 1. 📡 WiFi Suite (`WiFi`) — [src/wifi_module.cpp](src/wifi_module.cpp)
-* **WiFi Scan**: Asynchronous 2.4 GHz network discovery (up to `25` networks) with an animated hourglass splash screen. Displays **SSID** (including `<Hidden>`), **RSSI (dBm)**, **Channel**, **BSSID**, and **Encryption Mode** (`OPEN`, `WEP`, `WPA-PSK`, `WPA2-PSK`, `WPA/WPA2`, `WPA2-ENT`, `WPA3-PSK`, `WPA2/WPA3`).
-* **OTA Web Portal**: Spins up a SoftAP (`Proto-S1-OTA`, IP `192.168.4.1`) with a built-in **Captive Portal DNS server** (`generate_204`, `hotspot-detect.html`) and responsive Web UI to monitor SD storage usage, browse files, upload files wirelessly to the SD card, or delete files.
-* **Connect WiFi**: Scan nearby APs and enter passwords via a built-in **On-Screen Virtual Keyboard** (supports Caps Lock and Symbol modes), automatically saving valid credentials to NVS (`pw_wifi`).
-* **Saved Logs**: Persistent NVS storage for up to `12` WiFi networks with one-click reconnect or macOS/Windows-style modal delete confirmation.
+| External Module | VCC | GND | Signal / Data Connection | Notes |
+| :--- | :---: | :---: | :--- | :--- |
+| **MPU6050 IMU / BME280 / RTC** | `3.3` | `GND` | `SDA` → `SDA (21)`, `SCL` → `SCL (22)` | Shares I2C bus with OLED (`0x68`/`0x76`) |
+| **HC-SR04 Ultrasonic** | `+5` | `GND` | `TRIG` → `GPIO 2`, `ECHO` → `GPIO 14` | Selectable directly in on-screen Pin Picker |
+| **DHT11 Temp & Humidity** | `3.3` | `GND` | `DATA` → `GPIO 2` (or `14`/`12`) | Reads °C & % RH live |
+| **PIR Motion / IR Obstacle / TTP223** | `3.3` | `GND` | `OUT` → `GPIO 2`, `14`, or `34–39` | Polarity (`Active LOW`/`HIGH`) configurable on-screen |
+| **SG90 Servo / LED / Relay / NeoPixel** | `+5` / `3.3` | `GND` | `SIG` / `IN` → `GPIO 2`, `12`, or `14` | Controlled via GPIO Laboratory tools |
 
 ---
 
-### 2. 🔵 Bluetooth Low Energy (`Bluetooth`) — [src/bluetooth_module.cpp](src/bluetooth_module.cpp)
-Powered by **NimBLE-Arduino** with a **Composite HID Report Descriptor** (Report ID `1`: Keyboard, Report ID `2`: Mouse):
-* **BLE Scanner**: Scans nearby BLE peripherals (up to `30` devices), inspecting Device Name, MAC Address, Address Type, and RSSI signal strength.
-* **BLE Mouse**: Turns the 5-way D-pad into a wireless Bluetooth mouse with progressive hold acceleration (`20 ms` smooth ticks, speed ramp `3 -> 6 -> 10 -> 15`), left click, and live pairing status.
-* **BLE Keyboard**: Full virtual on-screen keyboard (`1234567890` / `qwerty` / `asdf` / `zxcv`) plus a **Special / Function Keys page** (`ESC`, `TAB`, `ENT`, `DEL`, `SPC`, `HOME`, `END`, `PGUP`, `PGDN`, `WIN`).
-* **HID Scripts (DuckyScript Runner)**: Scans `/scripts`, `/badkb`, `/hid`, and `/` on the MicroSD card for `.txt` payloads and executes them over BLE HID with live OLED progress bar and abort support. Supported commands:
+## 🛠️ All Built-In Features (`Protoware OS v2.5`)
+
+### 1. 📡 WiFi Suite
+* **WiFi Scan**: Scans nearby 2.4 GHz networks (up to 25 APs) displaying SSID (including hidden SSIDs), signal strength (RSSI in dBm), channel, BSSID, and security protocol (`OPEN`, `WEP`, `WPA`, `WPA2`, `WPA3`, `WPA2-ENT`).
+* **OTA Web Portal**: Creates a local Wi-Fi hotspot (`Proto-S1-OTA`, IP `192.168.4.1`) with captive portal redirect—connect from any phone or laptop browser to monitor MicroSD free space, upload files wirelessly, or delete files on the SD card.
+* **Connect WiFi**: Pick a scanned network and enter its password using the built-in **on-screen keyboard** (lowercase, uppercase, numbers, and symbols). Valid networks are remembered automatically.
+* **Saved Logs**: View up to 12 saved Wi-Fi credentials for 1-click reconnection or deletion.
+
+### 2. 🔵 Bluetooth Low Energy (`BLE`)
+* **BLE Scanner**: Discovers nearby Bluetooth Low Energy devices (up to 30 devices), showing device name, MAC address, address type, and RSSI.
+* **BLE Mouse**: Uses the 5-way navigation pad as a wireless Bluetooth mouse with smooth progressive cursor acceleration and left-click support. Pair directly with Windows, macOS, Android, or iOS.
+* **BLE Keyboard**: Full on-screen virtual wireless keyboard (alphanumeric + `ESC`, `TAB`, `ENTER`, `DEL`, `SPACE`, `HOME`, `END`, `PGUP`, `PGDN`, `WIN` keys).
+* **HID Scripts (DuckyScript Runner)**: Place `.txt` automation scripts inside `/scripts`, `/badkb`, `/hid`, or `/` on your MicroSD card and execute them over Bluetooth HID with a live progress bar. Supported script commands:
   * `STRING <text>`, `DELAY <ms>`, `REM <comment>`
   * `ENTER`, `TAB`, `SPACE`, `BACKSPACE`, `ESCAPE` / `ESC`
   * `GUI <key>` / `WINDOWS <key>`
   * `UP` / `UPARROW`, `DOWN` / `DOWNARROW`, `LEFT` / `LEFTARROW`, `RIGHT` / `RIGHTARROW`
 
----
+### 3. 💬 Communicate
+* **ESP Chat (Peer-to-Peer)**: Zero-router wireless messaging directly between nearby Proto S1 devices using ESP-NOW. Automatically discovers nearby peers, pairs with a popup alert, and lets you chat using the on-screen keyboard.
+* **MQTT Chat (Cloud/LAN Room)**: Multi-device chat over Wi-Fi via MQTT rooms (`protos1/chat/<room>`). Connects using your saved Wi-Fi credentials and allows custom room names.
+* **RF Chat (Sub-GHz)**: Expansion menu interface prepared for external `433 MHz` / `CC1101` Sub-GHz transceiver hardware.
 
-### 3. 💬 Communicate (`Communicate`) — [src/communicate_module.cpp](src/communicate_module.cpp)
-* **ESP Chat (ESP-NOW Peer-to-Peer)**: Zero-router wireless chat between Proto S1 units over ESP-NOW (`Channel 1`). Features a 64×64 animated discovery screen, unique hardware UID (`Proto-<MAC>`), automatic peer beacon handshake popup (`** PEER FOUND! **`), message history log, and built-in virtual keyboard.
-* **MQTT Chat**: Multi-device WiFi internet/LAN chat via `broker.hivemq.com:1883` using **PubSubClient** (`protos1/chat/<room>`). Automatically connects using saved NVS WiFi credentials and lets you customize room subjects on the OLED keyboard.
-* **RF Chat (Sub-GHz)**: Dedicated menu module prepared for external **CC1101 / 433 MHz** Sub-GHz module expansion (displays hardware detection status).
+### 4. 🔬 Sensor Diagnostic Lab
+Includes an interactive **on-screen 24-pin selector** so you can plug a sensor into any safe pin without changing code:
+* **MPU6050 (6-Axis IMU)**: Real-time **Roll, Pitch, and Yaw** readout with animated horizon display and calibration zeroing (`SDA 21` / `SCL 22`).
+* **IR Sensor**: Digital infrared obstacle detection counter with switchable `Active-LOW` / `Active-HIGH` polarity.
+* **Ultrasonic (HC-SR04)**: Dual-pin (`TRIG` + `ECHO`) distance measurement in `cm`, `in`, and `m`, plus a `0–400 cm` visual bar graph.
+* **PIR Motion Sensor**: Live motion trigger status, event counter, and elapsed hold timer.
+* **Touch Sensor (TTP223)**: Capacitive touch trigger counter with configurable `Active-HIGH` / `Active-LOW` logic.
+* **DHT11**: Real-time temperature ($^\circ\text{C}$) and relative humidity ($\%$) monitor.
 
----
+### 5. ⚡ GPIO Laboratory (`11` Hardware Tools)
+Use the interactive **24-pin visual selector** to drive signals on any safe GPIO pin:
+* **Servo**: `0°` to `180°` sweep in `2°` increments with live microsecond pulse-width display (`500 µs – 2500 µs`).
+* **Sine Wave**: Adjustable frequency generator (`100 Hz – 10,000 Hz`) with live animated OLED waveform preview.
+* **Square Wave**: Adjustable frequency (`50 Hz – 40,000 Hz`) and duty cycle (`%`) PWM generator.
+* **Triangle Wave**: Adjustable linear ramp generator (`50 Hz – 5,000 Hz`) with live waveform display.
+* **Blink LED**: Selectable blink frequencies (`1 Hz`, `2 Hz`, `5 Hz`, `10 Hz`, or `Manual` toggle).
+* **Flash LED**: High-speed `Strobe` (adjustable Hz), steady `Torch (ON)`, and `Pulse` modes.
+* **Motor Driver**: PWM speed control (`0% – 100%`) with `Forward` / `Reverse` toggle.
+* **Relay**: Instant `ON` / `OFF` relay switching screen.
+* **NeoPixel**: Addressable RGB LED control with `Red`, `Green`, `Blue`, `White`, `Rainbow`, and `Off` presets.
+* **Push Button**: External switch tester with press counter and live `16`-sample scrolling logic trace.
+* **I2C Scanner**: Scans the I2C bus (`GPIO 21 / 22`) and identifies common connected chipsets (`OLED`, `MPU6050`, `DS3231`, `BME280/BMP280`, `PCF8574`, `INA219`, `PCA9685`, `ADS1115`, `EEPROM`, `MAX30102`).
 
-### 4. 🔬 Sensor Diagnostic Lab (`Sensor`) — [src/sensor_module.cpp](src/sensor_module.cpp)
-Includes the interactive **24-Pin Visual Sensor Pin Picker** (supports single-pin sensors plus dual-pin TRIG/ECHO selection for Ultrasonic):
-* **MPU6050 (6-Axis IMU)**: I2C (`0x68` / `0x69`) accelerometer + gyroscope fusion computing real-time **Roll, Pitch, and Yaw**, displayed with an animated horizon indicator and calibration zeroing.
-* **IR Sensor (LM393 Obstacle Module)**: Digital obstacle trigger monitor with live trigger counter and switchable `Active-LOW` / `Active-HIGH` polarity.
-* **Ultrasonic (HC-SR04)**: Interactive two-step pin assignment (`TRIG` & `ECHO`), microsecond pulse timing, smoothed distance readout in `cm`, `in`, and `m`, plus a scaled `0–400 cm` range bar.
-* **PIR Motion Sensor**: Real-time motion detection state, event counter, and elapsed hold timer.
-* **Capacitive Touch Sensor (TTP223)**: Live touch detection with counter and configurable `Active-HIGH` / `Active-LOW` logic level.
-* **DHT11**: Single-wire temperature ($^\circ\text{C}$) and relative humidity ($\%$) live decoder.
+### 6. 🕹️ Retro Arcade Games
+Built-in games with persistent saved high scores:
+* **Snake** — Classic directional arcade snake
+* **Bird** — Flappy Bird-style obstacle dodger
+* **Bricks** — Breakout paddle & brick breaker
+* **Pong** — Single-player vs AI paddle tennis
 
----
+### 7. ⚙️ System Settings & UI Customization
+* **4 Main Menu Themes**: `Pages`, `List` (animated icons), `Wii` (channel grid), and `DSi` (carousel cards)
+* **2 Submenu Styles**: `Roll` and `List`
+* **Color Scheme**: `Normal` or `Inverted` high-contrast mode
+* **Standby Auto-Sleep**: `Off`, `15s`, `30s`, `1m`, `2m`, or `5m`
+* **Brightness**: Live OLED contrast control (`10% – 100%`)
+* **System Info**: Displays Flash size/speed, Free RAM, Free App space, and MicroSD storage capacity
+* **Restart / Reset / About**: Quick reboot, factory UI reset, and custom animated Proto S1 brand screen
 
-### 5. ⚡ GPIO Laboratory (`GPIO`) — [src/gpio_module.cpp](src/gpio_module.cpp)
-Features `11` hardware signal & actuator tools mapped to any safe pin selected on the interactive **24-Pin Visual Pin Selector**:
-1. **Servo**: Precise `50 Hz` PWM control (`0° – 180°` angle in `2°` increments) with live pulse-width readout (`500 µs – 2500 µs`) and gauge bar.
-2. **Sine Wave**: Real-time animated OLED waveform oscilloscope + frequency sweep (`100 Hz – 10,000 Hz`).
-3. **Square Wave**: Hardware LEDC PWM (`10-bit` resolution) with live adjustable frequency (`50 Hz – 40,000 Hz`) and duty cycle percentage.
-4. **Triangle Wave**: Smooth linear ramp waveform generator (`50 Hz – 5,000 Hz`) with live OLED waveform preview.
-5. **Blink LED**: Selectable blink rates (`1 Hz`, `2 Hz`, `5 Hz`, `10 Hz`, or `Manual` toggle).
-6. **Flash LED**: Three operating modes — `Strobe` (adjustable Hz), `Torch (ON)`, and `Pulse`.
-7. **Motor Driver**: DC motor PWM speed control (`0% – 100%`) with Forward/Reverse direction toggle.
-8. **Relay**: Direct latching relay ON/OFF control screen.
-9. **NeoPixel**: WS2812B RGB control with preset modes (`Red`, `Green`, `Blue`, `White`, `Rainbow`, `Off`).
-10. **Push Button**: Digital input state tester with press counter and live `16`-sample scrolling logic waveform history.
-11. **I2C Scanner**: Scans the I2C bus (`GPIO 21 / 22`) and auto-identifies common peripherals (`0x20–0x27` PCF8574/LCD, `0x3C/0x3D` OLED, `0x40` INA219/PCA9685, `0x48/0x49` ADS1115/TMP102, `0x50` AT24C32, `0x57` MAX30102, `0x68/0x69` MPU6050/DS3231, `0x76/0x77` BME280/BMP280).
-
----
-
-### 6. 🕹️ Retro Arcade Games (`Games`) — [src/games_module.cpp](src/games_module.cpp)
-Four crisp OLED arcade games with **persistent NVS high-score saving** (`pw_games`):
-* **Snake**: Classic 4-directional snake with food spawning, collision detection, and score tracking.
-* **Bird**: Fast-paced Flappy Bird clone with gravity/jump physics and scrolling pipe obstacles.
-* **Bricks**: Paddle Breakout game with angled ball deflection physics and destructible brick grid.
-* **Pong**: Single-player vs AI table tennis with predictive AI paddle movement and win counter.
-
----
-
-### 7. ⚙️ System Settings & UI Engines (`Settings`) — [src/settings.cpp](src/settings.cpp) & [src/interface/](src/interface/)
-All user preferences are saved persistently in NVS (`protos1`):
-* **Interface Customization**:
-  * **4 Main Menu Styles**: `Pages` (minimalist full-card view), `List` (animated sidebar list with live icons), `Wii` (6-slot channel grid launcher), and `DSi` (carousel card dock).
-  * **2 Submenu Styles**: `Roll` (kinetic rolling selector) and `List` (compact rows).
-  * **Color Scheme**: `Normal` (white-on-black) or `Inverted` (high-contrast black-on-white).
-  * **Standby Auto-Sleep**: `Off`, `15s`, `30s`, `1m`, `2m`, or `5m` inactivity screen timeout.
-* **Brightness**: Live hardware OLED contrast slider from `10%` to `100%`.
-* **System Info**: Reports Flash Chip size & clock (`MB`/`MHz`), Free Heap RAM (`KB`), Free App partition space (`KB`), and MicroSD Card Free/Total storage.
-* **Restart & Reset**: Instant `ESP.restart()` or one-click restoration of factory UI preferences.
-* **About**: Plays a custom **150-frame 128×64 monochrome brand animation** ([src/about_animation.cpp](src/about_animation.cpp)), complementing the **150-frame boot animation** ([src/boot_animation.cpp](src/boot_animation.cpp)) with instant any-button skip.
+### 8. 🔄 Firmware Management & Web Flasher
+* **SD Card `.bin` Flasher**: Place compiled `.bin` firmware files in `/firmware`, `/bin`, or `/` on your MicroSD card to flash directly on the device—no computer required.
+* **Wi-Fi Cloud OTA Update**: Updates firmware directly over HTTPS using saved Wi-Fi credentials.
+* **Dual-OTA Safety**: Uses twin firmware partitions with automatic rollback protection so interrupted updates never brick the hardware.
+* **Browser Web Flasher**: Connect Proto S1 via USB using Chrome, Edge, Brave, or Opera to check device license status and flash updates in 1 click. *(Unauthorized devices can copy their MAC address directly from the Web Flasher and request activation via WhatsApp.)*
 
 ---
 
-### 8. Firmware Hub & Dual-OTA
-Source: [src/firmware_module.cpp](src/firmware_module.cpp) & [partitions_ota.csv](partitions_ota.csv)
-* **Flash (.bin) from SD Card**: Scans `/firmware`, `/bin`, and `/` on the MicroSD card (up to `25` `.bin` files) and writes directly to the Dual-OTA partition with confirmation modal and watchdog protection.
-* **GitHub Cloud OTA Update**: Connects via saved WiFi credentials to stream updates over HTTPS (`WiFiClientSecure`) with live percentage progress bar.
-* **Version Diagnostics**: Displays `Proto S1 v2.5`, Compile Date, ESP-IDF SDK version, and Silicon revision (`ESP32-D0WD`).
+## 📞 Orders, Activation & Technical Support
 
-#### Dual-OTA Partition Table ([partitions_ota.csv](partitions_ota.csv))
-Twin `1.98 MB` application partitions ensure updates never brick the device—if a new firmware crashes before marking itself valid (`esp_ota_mark_app_valid_cancel_rollback()`), the ESP32 bootloader automatically rolls back to the previous working image:
-```csv
-# Name,   Type, SubType, Offset,  Size, Flags
-nvs,      data, nvs,     0x9000,  0x5000,
-otadata,  data, ota,     0xe000,  0x2000,
-app0,     app,  ota_0,   0x10000, 0x1F0000,
-app1,     app,  ota_1,   0x200000,0x1F0000,
-```
-
----
-
-## 🌐 Web Serial Flasher Suite ([web/index.html](web/index.html))
-
-Proto S1 ships with a bright-theme **Web Serial Firmware Deployment Suite** built with `esptool-js` for driver-free, zero-install browser flashing (Chrome, Edge, Brave, Opera):
-
-* **MAC License Verification**: Reads the connected ESP32 hardware MAC address and checks against the remote `authorized_devices.json` registry before permitting writes. Unauthorized units are given a 1-click **Copy MAC Address** button and direct **WhatsApp activation link** (`+91 7338006528`).
-* **Auto-Injected Boot Essentials**: Embedded Base64 bootloader (`0x1000`), partition table (`0x8000`), and `boot_app0` (`0xE000`) guarantee even freshly erased chips boot cleanly when flashing app binaries at `0x10000`, or full factory images at `0x0000`.
-* **Cloud or Local `.bin` Support**: Stream the official release directly or select a custom local compiled `.bin` file, with selectable baud rates (`115200` / `460800` / `921600`) and full-chip erase option.
-
----
-
-## 💻 Building from Source (PlatformIO)
-
-### Prerequisites
-* [VS Code](https://code.visualstudio.com/) with the [PlatformIO IDE Extension](https://platformio.org/)
-* [Git](https://git-scm.com/)
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/ProtoX-CREATION/ProtoS1.git
-cd ProtoS1
-```
-
-### 2. PlatformIO Environments ([platformio.ini](platformio.ini))
-Two ready-to-build environments are configured:
-* **`esp32dev`** *(default)*: `-D DISPLAY_TYPE=DISPLAY_AUTO` (auto-detects SH1106 1.3" & SSD1306 0.96")
-* **`esp32dev_096`**: `-D DISPLAY_TYPE=DISPLAY_SSD1306` (dedicated 0.96" SSD1306 build)
-
-Library dependencies managed automatically by PlatformIO:
-* `adafruit/Adafruit GFX Library@^1.11.9`
-* `adafruit/Adafruit SH110X@^2.1.14`
-* `adafruit/Adafruit SSD1306@^2.5.17`
-* `gyverlibs/GyverButton@^3.8`
-* `olikraus/U8g2_for_Adafruit_GFX@^1.8.0`
-* `h2zero/NimBLE-Arduino@^2.5.0`
-* `knolleary/PubSubClient@^2.8`
-
-### 3. Build, Upload & Monitor
-```bash
-# Compile firmware binary
-pio run
-
-# Upload to Proto S1 via USB Serial
-pio run -t upload
-
-# Open Serial Monitor (115200 baud)
-pio run -t monitor
-```
-
----
-
-## 📂 Repository File Layout
-
-```text
-ProtoS1/
-├── include/
-│   ├── CONFIG.h                 # Global configuration, OLED pins & OTA URLs
-│   ├── display.h                # DualOLED auto-detect driver (SH1106 / SSD1306)
-│   ├── hourglass_anim.h         # Animated loading frames for WiFi / MQTT / OTA
-│   └── pindefs.h                # Fixed button, I2C, and VSPI SD pin definitions
-├── partitions_ota.csv           # Dual-slot 1.98 MB OTA partition layout
-├── platformio.ini               # PlatformIO build environments & dependencies
-├── protoware WEB/               # Official website assets (https://s1.protox.in/)
-│   └── protoware/
-│       ├── index.html           # Product portal, specs & WhatsApp integration
-│       ├── styles.css           # Bright studio design system
-│       └── script.js            # GSAP ScrollTrigger cinematic video scrubber
-├── src/
-│   ├── interface/
-│   │   ├── menu/                # 4 Main Menu Engines (list, dsi, wii, pages)
-│   │   └── submenu/             # 2 Submenu Engines (list, roll)
-│   ├── menu/                    # Menu item lists, icons & bitmap assets
-│   ├── about_animation.cpp      # 150-frame 128x64 monochrome About animation
-│   ├── bluetooth_module.cpp     # NimBLE Scanner, HID Mouse/Kbd & DuckyScript runner
-│   ├── boot_animation.cpp       # 150-frame 128x64 startup animation
-│   ├── communicate_module.cpp   # ESP-NOW chat, MQTT chat & RF placeholder
-│   ├── firmware_module.cpp      # SD .bin flasher, GitHub OTA & Version info
-│   ├── games_module.cpp         # Snake, Bird, Bricks & Pong + NVS high scores
-│   ├── gpio_module.cpp          # 24-pin picker, waveforms, servo, actuators & I2C scan
-│   ├── main.cpp                 # Boot sequence, OTA validation & event loop
-│   ├── sensor_module.cpp        # 24-pin picker & 6 live sensor diagnostic tools
-│   ├── settings.cpp             # NVS preferences, brightness, standby & sysinfo
-│   └── wifi_module.cpp          # WiFi scan, Captive OTA Web Portal & NVS saved logs
-├── web/
-│   ├── authorized_devices.json  # Authorized hardware MAC registry
-│   ├── embedded_boot_data.js    # Bootloader, partition & boot_app0 Base64 blobs
-│   ├── esptool.js               # Web Serial ESP32 flashing engine
-│   └── index.html               # Bright-theme Web Serial Flasher portal
-└── README.md                    # Complete hardware & software documentation
-```
-
----
-
-## 📞 Hardware Availability & Support
-
-For hardware orders, device activation, enterprise licensing, or technical enquiries:
-
-* **Official Device Portal**: [https://s1.protox.in/](https://s1.protox.in/)
-* **GitHub Repository**: [https://github.com/ProtoX-CREATION/ProtoS1](https://github.com/ProtoX-CREATION/ProtoS1)
-* **Direct WhatsApp Support**: [Chat on WhatsApp (+91 7338006528)](https://wa.me/917338006528?text=Enquiry%20for%20the%20Proto%20S1%20hardware)
-* **Organization**: **ProtoX** ([ProtoX-CREATION](https://github.com/ProtoX-CREATION))
+* **Official Website**: [https://s1.protox.in/](https://s1.protox.in/)
+* **GitHub Organization**: [https://github.com/ProtoX-CREATION/ProtoS1](https://github.com/ProtoX-CREATION/ProtoS1)
+* **WhatsApp Support & Hardware Enquiries**: [+91 7338006528](https://wa.me/917338006528?text=Enquiry%20for%20the%20Proto%20S1%20hardware)
+* **Company**: **ProtoX**
 
 ---
 
 <p align="center">
-  <sub>Proto S1 Multi-Tool • Protoware OS v2.5 • Engineered by ProtoX-CREATION. All rights reserved.</sub>
+  <sub>Proto S1 Hardware Multi-Tool • Protoware OS v2.5 • ProtoX. All rights reserved.</sub>
 </p>
